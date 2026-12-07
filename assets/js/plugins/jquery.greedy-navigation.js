@@ -12,50 +12,33 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+function setMenuExpanded(expanded) {
+  $btn.attr('aria-expanded', expanded ? 'true' : 'false');
+  $btn.toggleClass('close', expanded);
+  $hlinks.toggleClass('hidden', !expanded);
+}
+
 function updateNav() {
+  var navWidth = $nav.width();
+  var spaceWithButton = navWidth - $btn.width() - 30;
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+  // The last overflow link can use the full width because its button disappears.
+  while(breaks.length && breaks[breaks.length - 1] <= (breaks.length === 1 ? navWidth : spaceWithButton)) {
+    $hlinks.children().first().appendTo($vlinks);
+    breaks.pop();
+  }
 
-  // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
-
-    // Record the width of the list
-    breaks.push($vlinks.width());
-
-    // Move item to the hidden list
-    $vlinks.children().last().prependTo($hlinks);
-
-    // Show the dropdown btn
-    if($btn.hasClass('hidden')) {
-      $btn.removeClass('hidden');
-    }
-
-  // The visible list is not overflowing
-  } else {
-
-    // There is space for another item in the nav
-    if(availableSpace > breaks[breaks.length-1]) {
-
-      // Move the item to the visible list
-      $hlinks.children().first().appendTo($vlinks);
-      breaks.pop();
-    }
-
-    // Hide the dropdown btn if hidden list is empty
-    if(breaks.length < 1) {
-      $btn.addClass('hidden');
-      $hlinks.addClass('hidden');
+  if(breaks.length || $vlinks.width() > navWidth) {
+    while($vlinks.width() > spaceWithButton && $vlinks.children().length > 1) {
+      breaks.push($vlinks.width());
+      $vlinks.children().last().prependTo($hlinks);
     }
   }
 
-  // Keep counter updated
-  $btn.attr("count", breaks.length);
-
-  // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
-    updateNav();
+  $btn.toggleClass('hidden', !breaks.length);
+  if(!breaks.length) {
+    setMenuExpanded(false);
   }
-
 }
 
 // Window listeners
@@ -65,8 +48,14 @@ $(window).resize(function() {
 });
 
 $btn.on('click', function() {
-  $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
+  setMenuExpanded($btn.attr('aria-expanded') !== 'true');
+});
+
+$nav.on('keydown', function(event) {
+  if(event.key === 'Escape' && $btn.attr('aria-expanded') === 'true') {
+    setMenuExpanded(false);
+    $btn.focus();
+  }
 });
 
 updateNav();
