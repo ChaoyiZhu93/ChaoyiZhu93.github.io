@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: ""
-excerpt: "About me"
+title: "Chaoyi Zhu"
+excerpt: "Hardware reliability engineer with a background in metrology and materials science."
 author_profile: false
 redirect_from: 
   - /about/
