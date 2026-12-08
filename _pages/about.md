@@ -1,55 +1,81 @@
 ---
 permalink: /
 title: "Chaoyi Zhu"
-excerpt: "Hardware reliability engineer with a background in metrology and materials science."
+excerpt: "Materials scientist and hardware reliability engineer working across AI, physics-based simulation, and real-world measurement."
 author_profile: false
+body_class: home-page
 redirect_from: 
   - /about/
   - /about.html
 ---
 <style>
-.layout--single .page {
+.home-page #main {
+  max-width: 1180px;
+  margin-top: clamp(1.25rem, 3vw, 2.25rem);
+}
+.home-page .page {
   float: none;
   width: 100%;
-  padding-right: 0;
+  padding: 0;
 }
-.layout--single .page__inner-wrap {
-  max-width: 1600px;
-  width: 98vw;
-  margin-left: max(12px, 1vw);
-  margin-right: auto;
-}
-.home-layout {
+.home-hero {
   display: grid;
-  grid-template-columns: minmax(190px, 260px) minmax(0, 1fr);
-  gap: clamp(0.8rem, 1.4vw, 1.2rem);
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 210px);
+  gap: clamp(1.25rem, 4vw, 3rem);
   align-items: start;
-  width: 100%;
+  margin-bottom: 2rem;
 }
-.home-left {
+.home-intro p {
+  max-width: 60ch;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.home-actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.7rem;
+  flex-wrap: wrap;
+  gap: 0.55rem;
 }
-.home-right {
+.home-actions a {
+  padding: 0.42rem 0.8rem;
+  border: 1px solid #233548;
+  border-radius: 6px;
+  background: #233548;
+  color: #fff;
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+.home-actions a:hover,
+.home-actions a:focus-visible {
+  text-decoration: underline;
+}
+.home-actions .home-action-secondary {
+  background: #fff;
+  color: #233548;
+}
+.home-profile {
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+}
+.home-photo {
+  display: block;
   width: 100%;
+  border-radius: 14px;
 }
 .home-tabs a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
-  margin-bottom: 0.45rem;
-  margin-right: 0.45rem;
+  width: 44px;
+  height: 44px;
   border: 1px solid #d9d9d9;
   border-radius: 10px;
   text-decoration: none;
 }
 .home-tabs .contact-logo {
-  width: 30px;
-  height: 30px;
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
 .home-tabs a:hover {
@@ -58,16 +84,47 @@ redirect_from:
 .home-tabs {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
+  gap: 0.3rem;
 }
-.home-summary {
-  width: 100%;
+.home-page .selected-work {
+  margin-bottom: 2.25rem;
+}
+.home-page .selected-work__projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.home-page .selected-work__project {
+  padding: 0.95rem;
+  border: 1px solid #dce3e9;
+  border-radius: 10px;
+  background: #f7f9fb;
+}
+.home-page .selected-work__organization {
+  margin: 0 0 0.45rem;
+  color: #465e74;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.home-page .selected-work__project h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+.home-page .selected-work__project p:not(.selected-work__organization),
+.home-page .selected-work__links {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.home-page .selected-work__links {
+  margin-top: 0.55rem;
+  padding-left: 1rem;
 }
 .experience-grid {
   margin-top: 0.35rem;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
 }
 .exp-card {
@@ -88,60 +145,56 @@ redirect_from:
   border: 1px solid #ececec;
   padding: 4px;
 }
-.exp-title {
+.home-page .exp-title {
   margin: 0;
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.2;
 }
-.exp-text {
+.home-page .exp-text {
   margin: 0.15rem 0 0;
   font-size: 0.87rem;
   color: #4d4d4d;
   line-height: 1.25;
 }
-.exp-meta {
+.home-page .exp-meta {
   margin: 0.12rem 0 0;
   font-size: 0.8rem;
   color: #757575;
 }
-.home-photo {
-  text-align: left;
-}
-.home-photo img {
-  width: min(260px, 100%);
-  border-radius: 16px;
-}
-@media (max-width: 1024px) {
-  .home-layout {
-    grid-template-columns: minmax(170px, 230px) minmax(0, 1fr);
-  }
-}
 @media (max-width: 820px) {
-  .home-layout {
+  .home-page .selected-work__projects {
     grid-template-columns: 1fr;
   }
-  .home-left {
-    margin-bottom: 0.5rem;
+}
+@media (max-width: 620px) {
+  .home-hero,
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-profile {
+    grid-template-columns: minmax(0, 90px) minmax(0, 1fr);
     align-items: center;
+    justify-items: start;
+    gap: 0.75rem;
   }
-  .home-tabs {
-    justify-content: center;
-  }
-  .home-photo {
-    text-align: center;
-  }
-  .home-photo img {
-    width: min(360px, 92vw);
+  .home-hero {
+    margin-bottom: 1.5rem;
   }
 }
 </style>
 
-<div class="home-layout">
-  <div class="home-left">
-    <div class="home-photo">
-      <img src="/images/profile.JPG" alt="Chaoyi Zhu profile photo">
+<div class="home-hero">
+  <div class="home-intro">
+    <p>{{ site.data.selected_work.introduction | escape }}</p>
+    <div class="home-actions">
+      {% comment %}Keep native fragment navigation so the browser moves focus and updates the URL.{% endcomment %}
+      <a href="#selected-work" data-ss-opts='{"excludeWithin":[".home-actions"]}'>Selected Work</a>
+      <a class="home-action-secondary" href="{{ '/cv/' | relative_url }}">CV</a>
     </div>
+  </div>
+  <div class="home-profile">
+    <img class="home-photo" src="{{ '/images/profile.JPG' | relative_url }}" alt="Chaoyi Zhu profile photo">
     <div class="home-tabs">
       <a href="mailto:{{ site.author.email }}" title="Email" aria-label="Email">
         <img class="contact-logo" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email logo">
@@ -157,9 +210,13 @@ redirect_from:
       </a>
     </div>
   </div>
-  <div class="home-right">
-    <div class="home-summary">
-      <div class="experience-grid">
+</div>
+
+{% include selected-work.html %}
+
+<section aria-labelledby="experience-title">
+  <h2 id="experience-title">Experience and Education</h2>
+  <div class="experience-grid">
       <article class="exp-card">
         <img class="exp-logo" src="/images/logo-apple-local.svg" alt="Apple logo">
         <div>
@@ -208,7 +265,5 @@ redirect_from:
           <p class="exp-meta">2012-2015 | London, UK</p>
         </div>
       </article>
-      </div>
-    </div>
   </div>
-</div>
+</section>

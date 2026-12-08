@@ -27,6 +27,33 @@
   }
 }
 
+.archive .selected-work__project {
+  margin-bottom: 1rem;
+
+  h3 {
+    margin: 0 0 0.35rem;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .selected-work__organization {
+    margin-bottom: 0.2rem;
+    color: #465e74;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .selected-work__links {
+    margin: 0.35rem 0 0;
+  }
+}
+
+.selected-work__links a {
+  color: #275575;
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
