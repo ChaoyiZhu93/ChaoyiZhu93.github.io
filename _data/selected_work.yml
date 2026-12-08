@@ -9,7 +9,7 @@ introduction: >-
 projects:
   - id: hardware-drop-simulation
     organization: Apple
-    title: AI-assisted drop simulation
+    title: Field Drop Simulation
     summary: >-
       Architected a field-drop simulator for consumer devices, integrating
       agentic workflows to capture real-world drop dynamics.

@@ -25,11 +25,13 @@ redirect_from:
   align-items: start;
   margin-bottom: 2rem;
 }
-.home-intro p {
-  max-width: 60ch;
+.home-intro .home-focus {
   margin-bottom: 1rem;
-  font-size: 1.05rem;
-  line-height: 1.55;
+  color: #233548;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-wrap: balance;
 }
 .home-actions {
   display: flex;
@@ -92,6 +94,7 @@ redirect_from:
 .home-page .selected-work__projects {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   gap: 0.75rem;
 }
 .home-page .selected-work__project {
@@ -186,7 +189,7 @@ redirect_from:
 
 <div class="home-hero">
   <div class="home-intro">
-    <p>{{ site.data.selected_work.introduction | escape }}</p>
+    <p class="home-focus">Materials Research, Failure Analysis, Manufacturing, Hardware Reliability</p>
     <div class="home-actions">
       {% comment %}Keep native fragment navigation so the browser moves focus and updates the URL.{% endcomment %}
       <a href="#selected-work" data-ss-opts='{"excludeWithin":[".home-actions"]}'>Selected Work</a>
