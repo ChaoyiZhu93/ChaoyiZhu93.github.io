@@ -9,28 +9,31 @@ redirect_from:
 
 {% include base_path %}
 
-Summary
-======
-Experienced system design engineer in high-precision metrology for process control and defect inspection. Expert knowledge in electron microscopy and high-throughput image analysis for defect/feature extraction. Passionate about coupling physics-based simulation to characterize and understand material properties.  Familiar with design for manufacturing, measurement system analysis, root cause analysis, and project management. Self-motivated problem solver with excellent communication skills.
+## Summary
 
-Education
-======
+{{ site.data.selected_work.introduction }}
+
+{% include selected-work.html %}
+
+## Education
+
 * Ph.D., M.S. in Materials Science and Engineering, UC San Diego, 2019
 * B.Eng. in Materials Science and Engineering, Imperial College London, 2015
 
-Work experience
-======
+## Work experience
+
 * June. 2025 - now: Hardware System Reliability Engineer
   * Apple, Culver City, CA
-  * Home/audio/Beats
+  * Led system reliability for a consumer electronics program and supported other home hardware programs.
 
 * Sept. 2022- June. 2025: Sr. Metrology Systems Engineer
   * Tesla, Fremont, CA
   * 4680 Cell Engineering
+  * Developed and scaled metrology prototypes for in-line battery thickness measurement and defect inspection.
 
 * Nov. 2021-Sept. 2022: Scientist
   * Eurofins: EAG Laboratory
-  * Advanced Imaging Group
+  * Applied U-Net segmentation to battery images to help customers isolate active material and reconstruct its 3D structure.
 
 * August 2021-Nov. 2021: Postdoctoral Scholar
   * University of California, Berkeley
@@ -41,11 +44,13 @@ Work experience
   * Carnegie Mellon University
   * Supervisor: Professor [Marc De Graef](https://www.cmu.edu/engineering/materials/people/faculty/bios/de_graef.html/)
   * Funding source: ONR (VBFF)
+  * Supervised PhD researchers working on CNN-assisted diffraction orientation indexing with physics-based simulation.
 
 * Oct. 2015-June 2019: Graduate Student Researcher
   * UC San Diego
   * Supervisor: Professor [Kenneth Vecchio](https://sites.google.com/eng.ucsd.edu/kennethvecchioresearchgroup/)
   * Funding sources: UCSD Fellowship/GSR/TA/DOE
+  * Built an in-situ mechanical test setup and evaluated computer vision-based strain mapping against digital image correlation and extensometer readings. [Strain-mapping study](https://doi.org/10.1088/1361-6501/ab65d9)
 
 * Oct 2014-July 2015: Undergraduate Researcher
   * Imperial College London   
@@ -58,8 +63,8 @@ Work experience
   * Final Presentation: [Download](/files/mpie-presentation.pdf)
                                                                                                                    
   
-Skills
-======
+## Skills
+
 * System Design:
   * Optical system
   * Vacuum system
@@ -96,8 +101,8 @@ Skills
   * Adobe (PS, Lightroom, Illustrator)
   * Grafana, InfluxDB
 
-Awards
-======
+## Awards
+
 * 2022 TMS - AIME CHAMPION H. MATHEWSON AWARD
 * Dissertation Year Fellowship
 * EBSD 2018 Travel Grant / GSR Travel Grant
@@ -107,14 +112,14 @@ Awards
 * Engineering Dean’s List (2012-2015)
 * Winner of Imperial College Festive Photo Competition
   
-Talks
-======
+## Talks
+
   <ul>{% for post in site.talks %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
   
-Teaching
-======
+## Teaching
+
   <ul>{% for post in site.teaching %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
