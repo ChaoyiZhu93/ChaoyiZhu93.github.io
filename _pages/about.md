@@ -25,15 +25,8 @@ redirect_from:
   align-items: start;
   margin-bottom: 2rem;
 }
-.home-intro p {
-  max-width: 60ch;
-  margin-bottom: 1rem;
-  font-size: 1.05rem;
-  line-height: 1.55;
-}
 .home-intro .home-focus {
-  max-width: none;
-  margin-bottom: 0.5rem;
+  margin-bottom: 1rem;
   color: #233548;
   font-size: 1.2rem;
   font-weight: 700;
@@ -196,7 +189,6 @@ redirect_from:
 <div class="home-hero">
   <div class="home-intro">
     <p class="home-focus">Materials Research, Failure Analysis, Manufacturing, Hardware Reliability</p>
-    <p>I build tools to solve technical challenges across different disciplines and guide engineering decisions.</p>
     <div class="home-actions">
       {% comment %}Keep native fragment navigation so the browser moves focus and updates the URL.{% endcomment %}
       <a href="#selected-work" data-ss-opts='{"excludeWithin":[".home-actions"]}'>Selected Work</a>
