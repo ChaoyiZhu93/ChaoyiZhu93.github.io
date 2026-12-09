@@ -27,12 +27,5 @@ projects:
     title: Machine learning for electron diffraction
     summary: >-
       Co-authored a Science study that identified crystal symmetry from
-      diffraction patterns, with tests on materials outside the training
-      set. At Carnegie Mellon, supervised PhD researchers on a separate
-      orientation-indexing method. That study reported a two-thirds
-      reduction in computation time compared with dictionary indexing alone.
-    links:
-      - title: Crystal symmetry study (Science)
-        url: https://doi.org/10.1126/science.aay3062
-      - title: Orientation-indexing study
-        url: https://doi.org/10.1016/j.matchar.2021.111213
+      diffraction patterns. At Carnegie Mellon, supervised research that
+      cut orientation-indexing computation time by two-thirds.
