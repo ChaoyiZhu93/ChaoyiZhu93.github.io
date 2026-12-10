@@ -94,7 +94,7 @@ redirect_from:
 .home-page .selected-work__projects {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: start;
+  align-items: stretch;
   gap: 0.75rem;
 }
 .home-page .selected-work__project {
