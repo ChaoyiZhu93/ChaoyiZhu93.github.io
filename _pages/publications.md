@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Publications"
+excerpt: "Selected peer-reviewed publications by Chaoyi Zhu in electron diffraction, machine learning for materials science, and alloy mechanics."
 permalink: /publications/
 author_profile: true
 ---

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+excerpt: "Curriculum vitae of Chaoyi Zhu, Hardware System Reliability Engineer at Apple and former Tesla Sr. Metrology Systems Engineer."
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -73,7 +74,7 @@ redirect_from:
 * Reliability Engineering:
   * PFMEA
   * Weibull analysis
-  * Accelerating life testing
+  * Accelerated life testing
   * Life stress models
 * Materials Characterization:
   * OLM/SEM/TEM/FIB
@@ -87,8 +88,8 @@ redirect_from:
   * Digital image correlation
 * Programming:
   * Matlab/Python/Fortran/SQL
-  * Git, CMake, VScode, Anaconda, LaTex, scikit-learn, TensorFlow, Jupyter Notebook
-  * OS: MacOS/win/Linux
+  * Git, CMake, VScode, Anaconda, LaTeX, scikit-learn, TensorFlow, Jupyter Notebook
+  * OS: macOS/Windows/Linux
 * Scientific software:
   * Abaqus
   * LAMMPS
@@ -97,7 +98,7 @@ redirect_from:
   * DAMASK (Crystal Plasticity Modeling)
   * Zemax
 * Other software:
-  * MS Office (Word, ppt, Excel)
+  * MS Office (Word, PowerPoint, Excel)
   * Adobe (PS, Lightroom, Illustrator)
   * Grafana, InfluxDB
 
@@ -114,12 +115,16 @@ redirect_from:
   
 ## Talks
 
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
+<ul>
+{% for post in site.talks reversed %}
+  {% include archive-single-talk-cv.html %}
+{% endfor %}
+</ul>
   
 ## Teaching
 
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+<ul>
+{% for post in site.teaching reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}
+</ul>

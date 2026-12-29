@@ -1,0 +1,72 @@
+name: Build Jekyll site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+          bundler-cache: true
+
+      - name: Build site with Jekyll
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --strict_front_matter
+
+      - name: Verify key pages and metadata
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import sys
+
+          site = Path("_site")
+          required_pages = [
+              "index.html",
+              "cv/index.html",
+              "publications/index.html",
+              "research/index.html",
+              "talks/index.html",
+              "teaching/index.html",
+              "404.html",
+              "sitemap.xml",
+          ]
+          missing = [p for p in required_pages if not (site / p).is_file()]
+          if missing:
+              print(f"Missing expected output files: {missing}", file=sys.stderr)
+              sys.exit(1)
+
+          forbidden = [
+              "talkmap.html",
+              "terms/index.html",
+              "files/Chaoyi_Zhu_Resume_2021.pdf",
+          ]
+          present = [p for p in forbidden if (site / p).exists()]
+          if present:
+              print(f"Unexpected excluded/stale files in _site: {present}", file=sys.stderr)
+              sys.exit(1)
+
+          home_html = (site / "index.html").read_text(encoding="utf-8")
+          for needle in ['meta name="description"', 'property="og:image"', 'twitter:card']:
+              if needle not in home_html:
+                  print(f"Expected {needle} in index.html", file=sys.stderr)
+                  sys.exit(1)
+          if "cdnjs.cloudflare.com/ajax/libs/mathjax" in home_html:
+              print("MathJax should not be loaded on homepage", file=sys.stderr)
+              sys.exit(1)
+          if "cdn.simpleicons.org" in home_html:
+              print("Homepage should use local contact icons instead of cdn.simpleicons.org", file=sys.stderr)
+              sys.exit(1)
+
+          print("All build and metadata checks passed.")
+          PY

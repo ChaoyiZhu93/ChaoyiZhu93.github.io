@@ -197,19 +197,19 @@ redirect_from:
     </div>
   </div>
   <div class="home-profile">
-    <img class="home-photo" src="{{ '/images/profile.JPG' | relative_url }}" alt="Chaoyi Zhu profile photo">
+    <img class="home-photo" src="{{ '/images/profile.JPG' | relative_url }}" alt="Chaoyi Zhu profile photo" width="700" height="711" decoding="async">
     <div class="home-tabs">
       <a href="mailto:{{ site.author.email }}" title="Email" aria-label="Email">
-        <img class="contact-logo" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email logo">
+        <img class="contact-logo" src="{{ '/images/gmail-logo.svg' | relative_url }}" alt="" width="24" height="24" aria-hidden="true">
       </a>
-      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener">
-        <img class="contact-logo" src="/images/linkedin-logo.svg" alt="LinkedIn logo">
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+        <img class="contact-logo" src="{{ '/images/linkedin-logo.svg' | relative_url }}" alt="" width="24" height="24" aria-hidden="true">
       </a>
-      <a href="{{ site.author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener">
-        <img class="contact-logo" src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar logo">
+      <a href="{{ site.author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener noreferrer">
+        <img class="contact-logo" src="{{ '/images/googlescholar-logo.svg' | relative_url }}" alt="" width="24" height="24" aria-hidden="true">
       </a>
-      <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener">
-        <img class="contact-logo" src="https://cdn.simpleicons.org/github/181717" alt="GitHub logo">
+      <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+        <img class="contact-logo" src="{{ '/images/github-logo.svg' | relative_url }}" alt="" width="24" height="24" aria-hidden="true">
       </a>
     </div>
   </div>
@@ -221,7 +221,7 @@ redirect_from:
   <h2 id="experience-title">Experience and Education</h2>
   <div class="experience-grid">
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-apple-local.svg" alt="Apple logo">
+        <img class="exp-logo" src="{{ '/images/logo-apple-local.svg' | relative_url }}" alt="Apple logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">Apple</p>
           <p class="exp-text">Hardware system reliability lead for next-gen Home, Audio, Beats products.</p>
@@ -229,7 +229,7 @@ redirect_from:
         </div>
       </article>
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-tesla-local.jpeg" alt="Tesla logo">
+        <img class="exp-logo" src="{{ '/images/logo-tesla-local.jpeg' | relative_url }}" alt="Tesla logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">Tesla</p>
           <p class="exp-text">4680 battery manufacturing metrology system for process control and defect inspection.</p>
@@ -237,7 +237,7 @@ redirect_from:
         </div>
       </article>
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-eag-local.jpg" alt="EAG logo">
+        <img class="exp-logo" src="{{ '/images/logo-eag-local.jpg' | relative_url }}" alt="EAG logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">Eurofins EAG Laboratories</p>
           <p class="exp-text">Scientist in advanced imaging and failure-analysis-driven materials characterization.</p>
@@ -245,7 +245,7 @@ redirect_from:
         </div>
       </article>
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-cmu.svg" alt="Carnegie Mellon logo">
+        <img class="exp-logo" src="{{ '/images/logo-cmu.svg' | relative_url }}" alt="Carnegie Mellon logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">Carnegie Mellon University</p>
           <p class="exp-text">Research associate: Advanced EBSD and simulation-based microscopy analytics in research.</p>
@@ -253,7 +253,7 @@ redirect_from:
         </div>
       </article>
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-ucsd.svg" alt="UCSD logo">
+        <img class="exp-logo" src="{{ '/images/logo-ucsd.svg' | relative_url }}" alt="UCSD logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">UC San Diego</p>
           <p class="exp-text">PhD in materials science with multiscale characterization and machine learning for materials discovery.</p>
@@ -261,7 +261,7 @@ redirect_from:
         </div>
       </article>
       <article class="exp-card">
-        <img class="exp-logo" src="/images/logo-imperial-local.jpg" alt="Imperial College London logo">
+        <img class="exp-logo" src="{{ '/images/logo-imperial-local.jpg' | relative_url }}" alt="Imperial College London logo" width="50" height="50" loading="lazy" decoding="async">
         <div>
           <p class="exp-title">Imperial College London</p>
           <p class="exp-text">BEng in materials science with strong thermodynamics, microstructure, and mechanics fundamentals.</p>
