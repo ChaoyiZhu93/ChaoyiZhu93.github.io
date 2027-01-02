@@ -5,14 +5,21 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/"{% if page.url == "/" or page.url == "/index.html" %} aria-current="page"{% endif %}>{{ site.title }}</a></li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
-              {% else %}
+              {% assign is_current = false %}
+            {% else %}
               {% assign domain = base_path %}
+              {% assign link_prefix = link.url | strip %}
+              {% if page.url == link_prefix or page.url contains link_prefix %}
+                {% assign is_current = true %}
+              {% else %}
+                {% assign is_current = false %}
+              {% endif %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url | strip }}"{% if is_current %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <button type="button" aria-label="More navigation links" aria-controls="site-nav-overflow" aria-expanded="false">

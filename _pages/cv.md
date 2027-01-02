@@ -23,42 +23,42 @@ redirect_from:
 
 ## Work experience
 
-* June. 2025 - now: Hardware System Reliability Engineer
+* Jun 2025 – Present: Hardware System Reliability Engineer
   * Apple, Culver City, CA
   * Led system reliability for a consumer electronics program and supported other home hardware programs.
 
-* Sept. 2022- June. 2025: Sr. Metrology Systems Engineer
+* Sep 2022 – Jun 2025: Sr. Metrology Systems Engineer
   * Tesla, Fremont, CA
   * 4680 Cell Engineering
   * Developed and scaled metrology prototypes for in-line battery thickness measurement and defect inspection.
 
-* Nov. 2021-Sept. 2022: Scientist
-  * Eurofins: EAG Laboratory
+* Nov 2021 – Sep 2022: Scientist
+  * Eurofins EAG Laboratories, Sunnyvale, CA
   * Applied U-Net segmentation to battery images to help customers isolate active material and reconstruct its 3D structure.
 
-* August 2021-Nov. 2021: Postdoctoral Scholar
-  * University of California, Berkeley
-  * Supervisor: Professor [Andrew Minor](https://foundry.lbl.gov/about/staff/andrew-minor/) and Professor [Peter Hosemann](https://nuc.berkeley.edu/people/peter-hosemann/)
+* Aug 2021 – Nov 2021: Postdoctoral Scholar
+  * University of California, Berkeley, Berkeley, CA
+  * Supervisors: Professor [Andrew Minor](https://foundry.lbl.gov/about/staff/andrew-minor/) and Professor [Peter Hosemann](https://nuc.berkeley.edu/people/peter-hosemann/)
   * Funding source: ONR and EPRI
 
-* August 2019-July 2021: Research Associate
-  * Carnegie Mellon University
-  * Supervisor: Professor [Marc De Graef](https://www.cmu.edu/engineering/materials/people/faculty/bios/de_graef.html/)
+* Aug 2019 – Jul 2021: Research Associate
+  * Carnegie Mellon University, Pittsburgh, PA
+  * Supervisor: Professor [Marc De Graef](https://www.cmu.edu/engineering/materials/people/faculty/bios/de_graef.html)
   * Funding source: ONR (VBFF)
-  * Supervised PhD researchers working on CNN-assisted diffraction orientation indexing with physics-based simulation.
+  * Supervised Ph.D. researchers working on CNN-assisted diffraction orientation indexing with physics-based simulation.
 
-* Oct. 2015-June 2019: Graduate Student Researcher
-  * UC San Diego
+* Oct 2015 – Jun 2019: Graduate Student Researcher
+  * UC San Diego, San Diego, CA
   * Supervisor: Professor [Kenneth Vecchio](https://sites.google.com/eng.ucsd.edu/kennethvecchioresearchgroup/)
   * Funding sources: UCSD Fellowship/GSR/TA/DOE
   * Built an in-situ mechanical test setup and evaluated computer vision-based strain mapping against digital image correlation and extensometer readings. [Strain-mapping study](https://doi.org/10.1088/1361-6501/ab65d9)
 
-* Oct 2014-July 2015: Undergraduate Researcher
-  * Imperial College London   
+* Oct 2014 – Jul 2015: Undergraduate Researcher
+  * Imperial College London, London, UK
   * Supervisor: Professor [Ben Britton](https://www.expmicromech.com/)
 
-* July 1st 2014-Sept 22nd 2014: Research Internship
-  * Max-Planck-Institute for Iron Research GmbH 
+* Jul 2014 – Sep 2014: Research Internship
+  * Max-Planck-Institute for Iron Research GmbH, Düsseldorf, Germany
   * Supervisor: Professor [Cem Tasan](https://tasan.mit.edu/research/) (now at MIT)
   * Funding source: DAAD RISE scholarship
   * Final Presentation: [Download](/files/mpie-presentation.pdf)
@@ -115,7 +115,7 @@ redirect_from:
   
 ## Talks
 
-<ul>
+<ul class="cv-list">
 {% for post in site.talks reversed %}
   {% include archive-single-talk-cv.html %}
 {% endfor %}
@@ -123,7 +123,7 @@ redirect_from:
   
 ## Teaching
 
-<ul>
+<ul class="cv-list">
 {% for post in site.teaching reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}
