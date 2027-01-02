@@ -240,8 +240,8 @@
         position: absolute;
         left: 0;
         bottom: 0;
-        height: 4px;
-        background: mix(#fff, $primary-color, 50%);
+        height: 3px;
+        background: mix(#fff, $primary-color, 45%);
         width: 100%;
         -webkit-transition: $global-transition;
         transition: $global-transition;
@@ -250,10 +250,20 @@
                 transform: scaleX(0); /* hide*/
       }
 
-      &:hover:before {
+      &:hover:before,
+      &[aria-current="page"]:before {
         -webkit-transform: scaleX(1);
             -ms-transform: scaleX(1);
                 transform: scaleX(1); /* reveal*/
+      }
+
+      &[aria-current="page"] {
+        color: $slate-ink;
+        font-weight: 600;
+
+        &:before {
+          background: $slate-ink;
+        }
       }
     }
   }
@@ -276,7 +286,13 @@
 
       &:hover {
         color: $masthead-link-color-hover;
-        background: mix(#fff, $primary-color, 75%);
+        background: $slate-surface;
+      }
+
+      &[aria-current="page"] {
+        color: $slate-ink;
+        font-weight: 600;
+        background: $slate-surface;
       }
     }
 

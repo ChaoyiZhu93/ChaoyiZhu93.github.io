@@ -1,10 +1,13 @@
 introduction: >-
-  I’m a materials scientist and hardware reliability engineer. I build tools
-  that connect AI, physics-based simulation, and real-world measurement.
-  My curiosity has taken me from structural materials research to battery
-  manufacturing and consumer electronics. I’m interested in using AI agents
-  to explore design alternatives and plan experiments, then checking their
-  recommendations against physical test results.
+  I’m a hardware engineer with a Ph.D. in materials science, with experience
+  spanning consumer electronics reliability, high-volume battery manufacturing
+  metrology, and failure analysis. From scaling in-line thickness and defect
+  inspection systems for 4680 battery production at Tesla to leading hardware
+  system reliability at Apple, my work centers on understanding how real
+  devices perform and fail in the field. I’m especially interested in bridging
+  AI into hardware design and manufacturing, pairing data-driven tools with
+  physics-based modeling and physical testing to speed up engineering
+  iteration.
 
 projects:
   - id: hardware-drop-simulation

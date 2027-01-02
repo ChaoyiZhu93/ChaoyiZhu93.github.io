@@ -25,13 +25,25 @@
       }
     }
   }
+
+  > h2,
+  section > h2 {
+    color: $slate-ink;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid $border-color;
+  }
 }
 
 .archive .selected-work__project {
-  margin-bottom: 1rem;
+  margin-bottom: 0.85rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid $slate-border;
+  border-radius: 10px;
+  background: $slate-surface;
 
   h3 {
     margin: 0 0 0.35rem;
+    color: $slate-ink;
   }
 
   p {
@@ -39,8 +51,8 @@
   }
 
   .selected-work__organization {
-    margin-bottom: 0.2rem;
-    color: #465e74;
+    margin-bottom: 0.25rem;
+    color: $slate-muted;
     font-size: 0.8rem;
     font-weight: 700;
   }
@@ -51,14 +63,130 @@
 }
 
 .selected-work__links a {
-  color: #275575;
+  color: $link-color;
+}
+
+/*
+   Publications
+   ========================================================================== */
+
+.pub-intro {
+  margin: 0 0 1.5rem;
+  color: $slate-muted;
+  font-size: 0.95rem;
+}
+
+.pub-section {
+  margin-bottom: 1.75rem;
+}
+
+.pub-section__heading {
+  margin: 1.5rem 0 0.85rem;
+  font-size: 1.15rem;
+  color: $slate-ink;
+}
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub-item {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid $slate-border;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.pub-list--featured {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.pub-item--featured {
+  padding: 0.85rem 1rem;
+  border: 1px solid $slate-border;
+  border-left: 3px solid $slate-ink;
+  border-radius: 8px;
+  background: $slate-surface;
+
+  &:last-child {
+    border-bottom: 1px solid $slate-border;
+  }
+}
+
+.pub-item__title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.35;
+
+  a {
+    color: $slate-ink;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub-item__authors {
+  margin-top: 0.25rem;
+  font-size: 0.86rem;
+  color: #4a5568;
+  line-height: 1.45;
+
+  strong {
+    color: $slate-ink;
+    font-weight: 700;
+  }
+}
+
+.pub-item__meta {
+  margin-top: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.6rem;
+  font-size: 0.84rem;
+}
+
+.pub-item__venue {
+  font-style: italic;
+  color: $slate-muted;
+  font-weight: 600;
+}
+
+.pub-item__year {
+  color: $slate-muted;
+}
+
+.pub-item__links {
+  font-size: 0.8rem;
+  color: $slate-muted;
+
+  a {
+    color: $link-color;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
 }
 
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
   font-size: $type-size-5;
-  color: mix(#fff, $gray, 25%);
+  color: $slate-muted;
   border-bottom: 1px solid $border-color;
 
   + .list__item .archive__item-title {
@@ -66,9 +194,57 @@
   }
 }
 
+.archive-intro {
+  margin: 0 0 1.35rem;
+  color: $slate-muted;
+  font-size: 0.95rem;
+}
+
+.cv-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  .list__item {
+    margin-bottom: 0;
+  }
+
+  .archive__item {
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+}
+
+.archive__item {
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid $slate-border;
+}
+
+.list__item:last-child .archive__item {
+  border-bottom: 0;
+}
+
 .archive__item-title {
+  margin-top: 0.25em;
   margin-bottom: 0.25em;
   font-family: $sans-serif-narrow;
+  color: $slate-ink;
+
+  a {
+    color: $slate-ink;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
 
   a + a {
     opacity: 0.5;
@@ -86,10 +262,22 @@
 
 .archive__item-excerpt {
   margin-top: 0;
-  font-size: $type-size-6;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
 
   & + p {
     text-indent: 0;
+  }
+
+  > p:last-child {
+    margin-bottom: 0;
+  }
+
+  img {
+    margin-top: 0.75rem;
+    border: 1px solid $slate-border;
+    border-radius: 8px;
   }
 }
 
@@ -104,10 +292,6 @@
 .archive__item:hover {
   .archive__item-teaser {
     box-shadow: 0 0 10px rgba(#000, 0.25);
-  }
-
-  .archive__item-title {
-    text-decoration: underline;
   }
 }
 
